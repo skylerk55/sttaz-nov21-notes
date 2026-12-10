@@ -1,7 +1,7 @@
 # MANIFEST — shell-disagreement
 
 **Paper:** Shell Disagreement Is Not a Resolution Artefact: A Convergence Diagnostic in a Scalar-Field Model
-**DOI:** 10.5281/zenodo.24427234
+**DOI:** 10.5281/zenodo.24427233
 **Date of record:** Nov 21, 2026 (Zenodo deposit)
 **Staged:** Dec 3, 2026 — staging only, NOT pushed to GitHub.
 
