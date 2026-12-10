@@ -1,7 +1,7 @@
 # MANIFEST — saddle-value
 
 **Paper:** A Recurrent Saddle Value in Scalar-Field Pair Mergers: A Measurement Report
-**DOI:** 10.5281/zenodo.24427167
+**DOI:** 10.5281/zenodo.24427166
 **Date of record:** Nov 21, 2026 (Zenodo deposit)
 **Staged:** Dec 3, 2026 — staging only, NOT pushed to GitHub.
 
