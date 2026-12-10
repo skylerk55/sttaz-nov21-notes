@@ -1,7 +1,7 @@
 # MANIFEST — two-tone-exchange
 
 **Paper:** Static Reads Misprice a Dynamical Coupling: A Two-Tone Exchange in a Classical Scalar-Field Lump
-**DOI:** 10.5281/zenodo.24427119
+**DOI:** 10.5281/zenodo.24427118
 **Date of record:** Nov 21, 2026 (Zenodo deposit)
 **Staged:** Dec 3, 2026 — staging only, NOT pushed to GitHub.
 
