@@ -1,7 +1,7 @@
 # MANIFEST — profile-construction
 
 **Paper:** Profile-Construction Agreement Fails at High Tone: A Numerical Note
-**DOI:** 10.5281/zenodo.24427331
+**DOI:** 10.5281/zenodo.24427330
 **Date of record:** Nov 21, 2026 (Zenodo deposit)
 **Staged:** Dec 3, 2026 — staging only, NOT pushed to GitHub.
 
