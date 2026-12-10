@@ -1,7 +1,7 @@
 # MANIFEST — tick-bend-back-reaction
 
 **Paper:** Back-Reaction Does Not Repair the Tick-Bend Map, and the Coupling Is Not Reciprocal: Two Measurements in a Scalar-Field Model
-**DOI:** 10.5281/zenodo.24427273
+**DOI:** 10.5281/zenodo.24427272
 **Date of record:** Nov 21, 2026 (Zenodo deposit)
 **Staged:** Dec 3, 2026 — staging only, NOT pushed to GitHub.
 
