@@ -1,7 +1,7 @@
 # MANIFEST — merger-chronology
 
 **Paper:** Merger Chronology of a Scalar-Field Lump Pair: Lock First, Saddle Last, and a Halt at Finite Separation
-**DOI:** 10.5281/zenodo.24427194
+**DOI:** 10.5281/zenodo.24427193
 **Date of record:** Nov 21, 2026 (Zenodo deposit)
 **Staged:** Dec 3, 2026 — staging only, NOT pushed to GitHub.
 
